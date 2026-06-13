@@ -1,0 +1,9 @@
+{
+    "name": "microcodes/raptora",
+    "description": "raptora - Smart addons like page redirect and text captcha for Contact Form 7",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "gregwar/captcha": "^2.0"
+    }
+}
