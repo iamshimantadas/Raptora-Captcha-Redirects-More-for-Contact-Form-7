@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'gregwar/captcha' => array(
-            'pretty_version' => 'v2.0.0',
-            'version' => '2.0.0.0',
-            'reference' => '35ca999bb5009b235ddd785d791621a51981a54c',
+            'pretty_version' => 'v1.3.0',
+            'version' => '1.3.0.0',
+            'reference' => '4edbcd09fde4353b94ce550f43460eba73baf2cc',
             'type' => 'library',
             'install_path' => __DIR__ . '/../gregwar/captcha',
             'aliases' => array(),

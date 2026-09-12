@@ -1,0 +1,136 @@
+/**
+ * Raptora Login Captcha Styles
+ * 
+ * @package Raptora
+ */
+
+/* Login page captcha styles */
+#loginform .raptora-login-captcha-wrap {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+#loginform .raptora-login-captcha-wrap label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+#loginform .raptora-login-captcha-wrap label .required {
+    color: #d63638;
+    margin-left: 2px;
+}
+
+#loginform .raptora-login-captcha-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 12px;
+}
+
+#loginform .raptora-login-captcha-image {
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    background: #f6f7f7;
+    padding: 4px;
+    max-width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+#loginform .raptora-login-refresh-captcha {
+    background: #f0f0f1 !important;
+    border: 1px solid #dcdcde !important;
+    border-radius: 4px !important;
+    padding: 4px 6px !important;
+    line-height: 1 !important;
+    min-height: 30px !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+}
+
+#loginform .raptora-login-refresh-captcha:hover {
+    background: #e0e0e1 !important;
+    border-color: #c3c4c7 !important;
+}
+
+#loginform .raptora-login-refresh-captcha:focus {
+    outline: 2px solid #2271b1 !important;
+    outline-offset: 2px !important;
+}
+
+.raptora-login-refresh-captcha .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+}
+
+.raptora-login-refresh-captcha.updating-message .dashicons {
+    animation: raptora-rotate 1s linear infinite;
+}
+
+@keyframes raptora-rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+#raptora_login_captcha {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* WordPress login form specific adjustments */
+.login .raptora-login-captcha-wrap .input {
+    font-size: 20px;
+    padding: 8px 12px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .raptora-login-captcha-container {
+        flex-wrap: wrap;
+    }
+    
+    .raptora-login-captcha-image {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Admin settings page preview */
+.raptora-login-captcha-preview {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    max-width: 400px;
+}
+
+.raptora-login-captcha-preview .raptora-login-captcha-image {
+    max-width: 300px;
+}
+
+.raptora-login-captcha-preview .input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background: #f0f0f1;
+}
+
+/* my css */
+#loginform .raptora-login-refresh-captcha .dashicons-image-rotate{
+        line-height: 0.9;
+}

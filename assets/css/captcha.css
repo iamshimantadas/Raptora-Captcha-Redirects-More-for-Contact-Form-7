@@ -1,9 +1,10 @@
 /**
- * Captcha styles for Raptora
+ * Raptora Captcha Styles
+ * 
  * @package Raptora
  */
 
-.raptora-cf7-captcha-wrap {
+.raptora-captcha-wrap {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -11,45 +12,54 @@
     margin: 10px 0;
 }
 
-.raptora-cf7-refresh-captcha {
+.raptora-captcha-image {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+    padding: 2px;
+}
+
+.raptora-refresh-captcha {
     cursor: pointer;
     width: 22px;
     height: 22px;
     font-size: 22px;
-    transition: transform 0.3s ease;
+    color: #555;
+    transition: color 0.2s ease;
 }
 
-.raptora-cf7-refresh-captcha:hover {
-    transform: rotate(90deg);
+.raptora-refresh-captcha:hover {
+    color: #0073aa;
 }
 
-.raptora-cf7-refresh-captcha.spinning {
-    animation: raptora-cf7-spin 0.5s linear infinite;
+.raptora-refresh-captcha.spinner {
+    background-position: center;
+    float: none;
+    margin: 0;
 }
 
-.raptora-cf7-refresh-captcha:disabled {
-    cursor: not-allowed;
-    opacity: 0.6;
-}
-
-.raptora-cf7-refresh-captcha:disabled:hover {
-    transform: none;
-}
-
-@keyframes raptora-cf7-spin {
-    0% {
-        transform: rotate(0deg);
-    }
-    100% {
-        transform: rotate(360deg);
-    }
-}
-
-.raptora-cf7-captcha-input {
+.raptora-captcha-input {
     min-width: 180px;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
 }
 
-.raptora-cf7-captcha-image {
-    border: 1px solid #ddd;
-    border-radius: 4px;
+.raptora-captcha-input:focus {
+    border-color: #0073aa;
+    outline: none;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .raptora-captcha-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .raptora-captcha-input {
+        min-width: 100%;
+        box-sizing: border-box;
+    }
 }

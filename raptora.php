@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Raptora – Captcha, Redirects & More for Contact Form 7
+ * Plugin Name: Raptora — Simple CAPTCHA. Stronger Security
  * Plugin URI: https://wordpress.org/plugins/raptora/
  * Description: Smart addons like page redirect, text captcha and many more in one platform for Contact Form 7.
- * Version: 1.0.0
+ * Version: 1.0.2
  * Author: microcodes
  * Author URI: https://microcodes.in
  * License: GPL v2 or later
@@ -20,22 +20,20 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-// plugin constants
-define('RAPTORA_VERSION', '1.0.0');
+// Plugin constants
+define('RAPTORA_VERSION', '1.0.2');
 define('RAPTORA_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('RAPTORA_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('RAPTORA_PLUGIN_BASENAME', plugin_basename(__FILE__));
 
-// Session key constant (not session_start)
-define('RAPTORA_SESSION_KEY', 'raptora_captcha_');
+// Load admin class
+require_once RAPTORA_PLUGIN_DIR . 'admin/class-admin.php';
 
-require_once RAPTORA_PLUGIN_DIR . 'includes/class-raptora-main.php';
+// Text captcha for cf7
+require_once RAPTORA_PLUGIN_DIR . 'modules/text-captcha.php';
 
-// Initialize plugin
-add_action('plugins_loaded', function () {
-    // Plugin main initialize
-    Raptora::get_instance();
-});
+// login captcha
+require_once RAPTORA_PLUGIN_DIR . 'modules/login-captcha.php';
 
-// Add after the plugin constants
-register_deactivation_hook(__FILE__, array('Raptora_Captcha', 'raptora_deactivate'));
+// Load lost password captcha (works independently)
+require_once RAPTORA_PLUGIN_DIR . 'modules/lostpassword-captcha.php';

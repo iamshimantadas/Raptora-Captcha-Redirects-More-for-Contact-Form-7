@@ -3,7 +3,7 @@ Contributors: microcodes
 Tags: contact form 7, cf7, redirect, text captcha,
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 1.0.0
+Stable tag: 1.0.2
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -25,6 +25,12 @@ No PHP sessions are used - fully compatible with caching plugins and managed Wor
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3. Requires Contact Form 7 plugin to be installed and activated
 
+== Screenshots ==
+
+1. **Page Redirect** - Redirect to page after successful form submission.
+2. **Text Captcha** - Text captcha for cf7 frontend.
+
+
 == Frequently Asked Questions ==
 
 = Does this work with caching plugins? =
@@ -41,6 +47,15 @@ Edit your Contact Form 7 form, go to the "Redirect Settings" panel, and select a
 
 == Changelog ==
 
+= 1.0.2 =
+* rest api incoming request block issue fixed.
+* Enable captcha for /wp-login and /forget-password
+
+
+= 1.0.1 =
+* Captcha in wp login page.
+* Captcha in wp forget password page.
+
 = 1.0.0 =
 * Initial release
 * Page redirect functionality
@@ -48,6 +63,12 @@ Edit your Contact Form 7 form, go to the "Redirect Settings" panel, and select a
 * No PHP sessions - compatible with caching
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+rest api incoming request block issue fixed. Enable captcha for /wp-login and /forget-password
+
+= 1.0.1 =
+login captcha & forget password page of wordpress captcha.
 
 = 1.0.0 =
 Initial release.
